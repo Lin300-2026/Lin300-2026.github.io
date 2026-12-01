@@ -26,17 +26,8 @@
       "/course-materials/lecture-notes/22_variation/index.html",
       "/course-materials/lecture-notes/23_syllables/index.html",
       "/course-materials/lecture-notes/24_prosodic-hierarchy/index.html",
-      "/course-materials/lecture-notes/25_stress/index.html"
-    ]
-  },
-  {
-    "listing": "/course-materials/handouts/index.html",
-    "items": [
-      "/course-materials/handouts/02_alternations/index.html",
-      "/course-materials/handouts/04_features/index.html",
-      "/course-materials/handouts/05_more-alternations/index.html",
-      "/course-materials/handouts/01_phonemic-analysis/index.html",
-      "/course-materials/handouts/03_opacity/index.html"
+      "/course-materials/lecture-notes/25_stress/index.html",
+      "/course-materials/lecture-notes/26_stress-ot/index.html"
     ]
   },
   {
@@ -66,9 +57,21 @@
       "/course-materials/lecture-notes/05_place-manner/index.html",
       "/course-materials/lecture-notes/24_prosodic-hierarchy/index.html",
       "/course-materials/lecture-notes/23_syllables/index.html",
+      "/course-materials/lecture-notes/26_stress-ot/index.html",
       "/course-materials/lecture-notes/11_sound/index.html",
       "/course-materials/lecture-notes/13_formants/index.html",
       "/course-materials/lecture-notes/15_abstraction/wugs/index.html"
+    ]
+  },
+  {
+    "listing": "/course-materials/handouts/index.html",
+    "items": [
+      "/course-materials/handouts/02_alternations/index.html",
+      "/course-materials/handouts/04_features/index.html",
+      "/course-materials/handouts/05_more-alternations/index.html",
+      "/course-materials/handouts/01_phonemic-analysis/index.html",
+      "/course-materials/handouts/03_opacity/index.html",
+      "/course-materials/handouts/06_stress/index.html"
     ]
   }
 ]
